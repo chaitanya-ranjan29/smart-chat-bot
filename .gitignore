@@ -1,0 +1,15 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Node.js
+node_modules/
+dist/
+
+# Data & DB (Very important!)
+chroma_db/
+data/
+
+# Environment variables
+.env
